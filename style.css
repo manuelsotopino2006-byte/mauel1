@@ -1,0 +1,96 @@
+/* Paleta (celeste elegante como la imagen) */
+:root {
+    --bg: #c8d8dd;
+    --primary: #9fbfc6;
+    --dark: #2c3e50;
+    --white: #ffffff;
+}
+
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+}
+
+/* HEADER */
+.top {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background: #dfe9ec;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.btn {
+    background: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.hero-text {
+    background: var(--primary);
+    padding: 40px;
+    text-align: center;
+}
+
+.hero-img {
+    background: url('https://picsum.photos/600/400') no-repeat center/cover;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    padding: 40px;
+}
+
+/* INFO (education + experience) */
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.info div {
+    background: var(--primary);
+    padding: 20px;
+}
+
+/* PRICING */
+.pricing {
+    text-align: center;
+    padding: 40px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: var(--white);
+    padding: 20px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: var(--dark);
+    color: white;
+}
